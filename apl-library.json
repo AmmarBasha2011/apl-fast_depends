@@ -1,0 +1,20 @@
+{
+  "name": "fast_depends",
+  "package": "fast-depends",
+  "version": "1.0.0",
+  "title": "مكتبة fast_depends — مكتبة fast_depends للغة APL للغة APL",
+  "description": "مكتبة fast_depends للغة APL. كلمات عربية للغة APL تلف حزمة fast_depends.",
+  "entry": "fast_depends_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fast-depends"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fast_depends"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fast_depends"
+}
